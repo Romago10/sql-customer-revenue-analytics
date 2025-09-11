@@ -1,4 +1,4 @@
-# 🛒 Project 2 – Customer & Revenue Analytics (SQL)
+# Project 2 – Customer & Revenue Analytics (SQL)
 
 ##  Overview
 This project simulates a **retail transaction database** and demonstrates how SQL can be used to analyze business performance, customer behavior, and product category trends.
