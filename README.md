@@ -28,13 +28,15 @@ Data spans **Jun 2024 – Aug 2025** with order statuses (Completed, Returned, C
 
 ---
 
-##  Setup (SQLite)
-1) Start SQLite in your project folder:
+## Setup (SQLite)
+
+### 1) Quick run (cross-platform)
 ```bash
-sqlite3 project2.db
+sqlite3 project2.db ".read 00_setup_sqlite.sql" ".read 02_analysis_queries_sqlite_optimized.sql"
+
 ```
 
-2) Import CSVs (if not already done):
+2) Import CSVs (only once):
 ```sql
 .mode csv
 .import customers.csv customers
