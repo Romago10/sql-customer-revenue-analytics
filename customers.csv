@@ -1,0 +1,401 @@
+customer_id,signup_date,segment,region
+1,2025-06-27,Small Business,East
+2,2024-08-01,Consumer,Central
+3,2024-05-03,Consumer,South
+4,2025-01-18,Small Business,East
+5,2024-10-05,Home Office,Central
+6,2025-06-10,Small Business,East
+7,2024-09-30,Consumer,West
+8,2024-11-03,Corporate,West
+9,2024-09-03,Corporate,West
+10,2024-12-01,Small Business,Central
+11,2024-03-21,Consumer,West
+12,2024-08-02,Consumer,Central
+13,2025-04-24,Consumer,Central
+14,2024-08-03,Consumer,Central
+15,2025-03-19,Consumer,Central
+16,2024-01-27,Consumer,Central
+17,2024-05-10,Consumer,West
+18,2024-07-02,Home Office,West
+19,2024-01-22,Small Business,South
+20,2025-03-03,Consumer,Central
+21,2024-01-08,Consumer,East
+22,2025-04-08,Corporate,West
+23,2024-12-24,Consumer,West
+24,2025-06-26,Consumer,South
+25,2025-01-06,Consumer,East
+26,2024-12-01,Consumer,East
+27,2024-03-23,Home Office,West
+28,2025-02-26,Consumer,West
+29,2024-11-16,Home Office,South
+30,2025-04-14,Corporate,East
+31,2024-12-04,Consumer,South
+32,2025-04-10,Consumer,East
+33,2025-02-27,Consumer,South
+34,2024-04-02,Corporate,East
+35,2025-03-04,Consumer,East
+36,2025-05-25,Consumer,Central
+37,2024-08-05,Corporate,South
+38,2024-11-12,Consumer,South
+39,2024-04-25,Consumer,Central
+40,2025-08-12,Consumer,South
+41,2024-06-13,Consumer,East
+42,2025-02-20,Small Business,South
+43,2025-07-28,Consumer,West
+44,2024-12-05,Corporate,Central
+45,2023-12-29,Consumer,South
+46,2025-01-23,Corporate,Central
+47,2024-04-05,Consumer,Central
+48,2025-06-18,Consumer,West
+49,2024-07-21,Small Business,South
+50,2025-08-13,Home Office,East
+51,2024-01-09,Small Business,South
+52,2025-06-25,Consumer,Central
+53,2025-05-01,Consumer,East
+54,2024-12-19,Consumer,Central
+55,2023-12-17,Corporate,West
+56,2024-06-12,Consumer,Central
+57,2025-07-26,Home Office,Central
+58,2025-08-06,Consumer,East
+59,2024-10-26,Small Business,West
+60,2024-04-10,Consumer,South
+61,2025-06-19,Home Office,West
+62,2025-08-21,Consumer,Central
+63,2023-12-31,Consumer,West
+64,2025-05-20,Corporate,West
+65,2024-08-09,Consumer,Central
+66,2024-05-05,Consumer,Central
+67,2024-02-13,Small Business,East
+68,2024-05-01,Home Office,Central
+69,2023-12-22,Consumer,East
+70,2025-02-09,Consumer,East
+71,2025-04-29,Consumer,East
+72,2024-10-07,Home Office,East
+73,2024-08-23,Consumer,West
+74,2024-05-12,Consumer,Central
+75,2024-07-08,Consumer,Central
+76,2024-07-27,Consumer,East
+77,2024-08-15,Corporate,South
+78,2023-12-04,Consumer,Central
+79,2024-01-11,Small Business,West
+80,2025-03-17,Consumer,South
+81,2025-08-01,Consumer,South
+82,2024-03-09,Consumer,East
+83,2024-07-12,Consumer,West
+84,2024-06-26,Small Business,South
+85,2024-07-25,Corporate,Central
+86,2024-06-24,Corporate,East
+87,2025-01-27,Corporate,Central
+88,2025-04-29,Consumer,South
+89,2024-12-29,Home Office,Central
+90,2025-01-25,Consumer,Central
+91,2024-08-15,Corporate,South
+92,2025-01-04,Consumer,East
+93,2025-08-29,Consumer,East
+94,2024-01-08,Consumer,Central
+95,2024-09-10,Consumer,South
+96,2025-01-23,Consumer,West
+97,2023-12-31,Consumer,Central
+98,2025-02-01,Small Business,Central
+99,2025-07-26,Consumer,West
+100,2025-06-21,Consumer,Central
+101,2025-04-29,Home Office,South
+102,2023-12-15,Home Office,Central
+103,2024-08-21,Consumer,Central
+104,2025-02-21,Consumer,West
+105,2025-07-22,Corporate,Central
+106,2023-12-01,Consumer,West
+107,2024-04-03,Small Business,West
+108,2024-02-14,Small Business,Central
+109,2024-10-25,Consumer,East
+110,2024-06-29,Consumer,East
+111,2025-06-10,Small Business,Central
+112,2025-07-31,Corporate,West
+113,2024-08-31,Corporate,West
+114,2024-04-26,Corporate,Central
+115,2025-06-16,Corporate,Central
+116,2024-06-03,Small Business,East
+117,2025-01-12,Small Business,South
+118,2025-04-23,Small Business,West
+119,2025-02-16,Corporate,Central
+120,2024-09-06,Home Office,Central
+121,2025-07-29,Corporate,South
+122,2025-06-26,Corporate,Central
+123,2024-07-08,Consumer,Central
+124,2025-05-03,Home Office,Central
+125,2024-10-18,Home Office,East
+126,2025-02-05,Corporate,East
+127,2024-06-03,Home Office,Central
+128,2024-10-08,Corporate,West
+129,2025-07-17,Consumer,Central
+130,2024-04-16,Consumer,East
+131,2024-02-21,Consumer,Central
+132,2024-01-22,Consumer,West
+133,2025-06-21,Consumer,West
+134,2025-08-17,Corporate,Central
+135,2025-08-22,Consumer,West
+136,2025-03-25,Corporate,Central
+137,2025-05-23,Consumer,West
+138,2025-08-16,Corporate,West
+139,2025-02-25,Consumer,Central
+140,2025-07-30,Consumer,East
+141,2024-05-21,Consumer,Central
+142,2024-12-29,Corporate,Central
+143,2025-04-22,Consumer,Central
+144,2024-04-26,Small Business,Central
+145,2025-04-17,Consumer,South
+146,2024-08-13,Consumer,South
+147,2025-05-20,Small Business,West
+148,2024-04-27,Corporate,East
+149,2024-02-19,Consumer,West
+150,2024-08-22,Corporate,West
+151,2024-09-27,Corporate,Central
+152,2025-03-13,Home Office,South
+153,2025-03-01,Consumer,East
+154,2024-11-18,Consumer,East
+155,2024-12-09,Corporate,East
+156,2024-09-07,Small Business,Central
+157,2024-02-14,Corporate,Central
+158,2025-03-31,Consumer,East
+159,2024-03-01,Corporate,South
+160,2023-12-09,Home Office,Central
+161,2024-08-12,Consumer,East
+162,2025-06-20,Consumer,Central
+163,2024-10-25,Corporate,Central
+164,2024-03-02,Consumer,West
+165,2024-01-08,Consumer,East
+166,2025-01-30,Consumer,East
+167,2025-01-02,Consumer,East
+168,2024-02-04,Consumer,South
+169,2025-05-14,Small Business,South
+170,2024-06-23,Home Office,East
+171,2025-01-31,Consumer,East
+172,2024-09-01,Small Business,East
+173,2025-04-13,Corporate,East
+174,2024-08-23,Consumer,South
+175,2024-08-11,Consumer,West
+176,2025-01-26,Consumer,West
+177,2024-11-27,Consumer,East
+178,2024-08-04,Corporate,Central
+179,2024-08-28,Corporate,West
+180,2024-12-23,Consumer,Central
+181,2025-06-12,Small Business,East
+182,2025-01-21,Home Office,Central
+183,2025-07-06,Consumer,Central
+184,2025-07-23,Small Business,East
+185,2024-05-18,Small Business,West
+186,2024-11-02,Small Business,South
+187,2025-04-24,Consumer,South
+188,2024-03-06,Home Office,West
+189,2025-01-15,Corporate,West
+190,2025-01-06,Home Office,South
+191,2025-07-11,Small Business,Central
+192,2025-05-09,Corporate,East
+193,2025-08-23,Home Office,South
+194,2024-08-28,Small Business,East
+195,2025-08-15,Home Office,Central
+196,2024-08-30,Consumer,East
+197,2023-12-29,Consumer,East
+198,2024-01-03,Consumer,West
+199,2024-10-19,Small Business,Central
+200,2025-03-01,Consumer,East
+201,2024-11-16,Corporate,East
+202,2024-08-17,Consumer,East
+203,2023-12-26,Corporate,West
+204,2024-08-31,Small Business,South
+205,2025-02-11,Small Business,West
+206,2024-02-06,Consumer,Central
+207,2024-12-28,Small Business,South
+208,2024-11-10,Corporate,Central
+209,2025-01-21,Consumer,East
+210,2025-05-18,Home Office,West
+211,2024-04-20,Consumer,West
+212,2025-06-07,Consumer,West
+213,2023-12-23,Home Office,West
+214,2024-05-15,Consumer,Central
+215,2024-08-02,Consumer,West
+216,2025-05-05,Consumer,West
+217,2024-06-06,Consumer,Central
+218,2025-03-16,Consumer,West
+219,2025-03-29,Corporate,South
+220,2024-08-25,Home Office,Central
+221,2025-07-21,Home Office,West
+222,2025-05-16,Home Office,Central
+223,2023-12-01,Home Office,West
+224,2024-05-06,Corporate,Central
+225,2025-06-11,Consumer,West
+226,2024-06-29,Consumer,West
+227,2024-03-28,Consumer,Central
+228,2024-04-29,Consumer,East
+229,2024-06-12,Corporate,West
+230,2025-03-08,Consumer,East
+231,2025-08-13,Home Office,Central
+232,2024-02-27,Small Business,East
+233,2025-02-10,Corporate,South
+234,2025-02-27,Consumer,West
+235,2024-06-17,Consumer,South
+236,2024-12-05,Small Business,South
+237,2024-05-27,Small Business,South
+238,2024-09-06,Consumer,South
+239,2024-01-27,Corporate,West
+240,2023-12-10,Consumer,Central
+241,2024-12-25,Consumer,East
+242,2024-04-12,Consumer,East
+243,2024-07-25,Consumer,West
+244,2024-07-16,Small Business,Central
+245,2024-02-28,Corporate,West
+246,2024-02-04,Consumer,Central
+247,2024-03-10,Home Office,South
+248,2025-03-09,Small Business,Central
+249,2024-08-14,Small Business,Central
+250,2025-02-11,Consumer,South
+251,2024-06-30,Consumer,South
+252,2024-08-09,Consumer,Central
+253,2025-04-25,Consumer,South
+254,2024-02-02,Consumer,South
+255,2024-09-25,Corporate,South
+256,2024-12-16,Consumer,East
+257,2023-12-13,Consumer,West
+258,2024-04-14,Consumer,West
+259,2025-06-30,Consumer,East
+260,2025-04-24,Consumer,Central
+261,2024-05-11,Consumer,Central
+262,2024-12-21,Consumer,South
+263,2025-03-15,Consumer,East
+264,2024-10-07,Consumer,South
+265,2025-01-21,Corporate,Central
+266,2024-02-16,Consumer,Central
+267,2024-11-28,Consumer,South
+268,2025-01-28,Consumer,Central
+269,2025-01-11,Small Business,West
+270,2024-07-12,Consumer,South
+271,2024-06-13,Corporate,West
+272,2025-07-27,Small Business,East
+273,2024-02-12,Consumer,South
+274,2024-11-21,Small Business,West
+275,2025-04-15,Corporate,Central
+276,2025-01-15,Consumer,West
+277,2025-01-11,Consumer,South
+278,2025-01-17,Home Office,East
+279,2025-03-18,Consumer,South
+280,2025-08-26,Small Business,Central
+281,2024-09-08,Consumer,East
+282,2024-02-13,Home Office,Central
+283,2024-01-17,Consumer,South
+284,2025-01-02,Home Office,West
+285,2025-07-24,Corporate,East
+286,2025-08-19,Consumer,West
+287,2024-12-20,Consumer,West
+288,2024-08-01,Consumer,Central
+289,2024-07-14,Consumer,Central
+290,2024-03-30,Consumer,West
+291,2024-04-02,Corporate,East
+292,2024-04-29,Corporate,Central
+293,2024-05-19,Home Office,West
+294,2024-11-10,Small Business,East
+295,2025-07-06,Corporate,South
+296,2024-03-15,Home Office,Central
+297,2025-03-21,Home Office,Central
+298,2025-08-14,Consumer,South
+299,2024-06-07,Consumer,West
+300,2024-01-11,Consumer,South
+301,2024-06-21,Consumer,West
+302,2024-09-21,Consumer,East
+303,2024-04-19,Consumer,West
+304,2025-04-20,Small Business,West
+305,2024-03-26,Home Office,Central
+306,2025-01-15,Consumer,East
+307,2024-12-29,Consumer,East
+308,2025-04-01,Consumer,East
+309,2024-06-03,Consumer,East
+310,2024-05-02,Consumer,Central
+311,2024-07-22,Home Office,East
+312,2025-01-17,Consumer,Central
+313,2024-01-20,Home Office,West
+314,2025-05-22,Small Business,Central
+315,2024-12-06,Consumer,South
+316,2025-07-13,Home Office,West
+317,2025-08-03,Corporate,Central
+318,2024-10-23,Consumer,West
+319,2025-06-20,Consumer,West
+320,2025-03-31,Home Office,South
+321,2024-12-14,Corporate,East
+322,2025-01-06,Home Office,East
+323,2024-01-30,Small Business,Central
+324,2025-05-26,Corporate,East
+325,2024-08-28,Small Business,South
+326,2024-11-23,Corporate,West
+327,2024-04-23,Corporate,South
+328,2024-10-18,Corporate,Central
+329,2025-08-17,Consumer,Central
+330,2025-07-23,Home Office,South
+331,2025-08-26,Corporate,West
+332,2024-02-08,Consumer,South
+333,2024-11-21,Small Business,East
+334,2024-09-25,Consumer,West
+335,2024-08-24,Corporate,East
+336,2024-06-21,Corporate,Central
+337,2024-12-29,Home Office,East
+338,2025-08-25,Consumer,South
+339,2025-08-22,Home Office,South
+340,2024-04-06,Home Office,South
+341,2025-03-02,Consumer,East
+342,2024-12-18,Consumer,Central
+343,2024-04-09,Corporate,West
+344,2024-11-25,Consumer,West
+345,2024-08-01,Consumer,West
+346,2024-08-08,Corporate,West
+347,2024-04-11,Consumer,Central
+348,2024-07-14,Corporate,Central
+349,2025-01-25,Consumer,West
+350,2024-03-02,Corporate,East
+351,2024-01-31,Consumer,East
+352,2024-07-06,Corporate,East
+353,2025-05-27,Consumer,South
+354,2025-06-16,Corporate,East
+355,2025-04-15,Consumer,East
+356,2024-08-31,Small Business,West
+357,2024-06-19,Corporate,South
+358,2025-02-23,Small Business,South
+359,2024-03-31,Corporate,Central
+360,2024-04-21,Consumer,Central
+361,2025-03-18,Home Office,West
+362,2024-11-10,Consumer,East
+363,2025-07-25,Consumer,South
+364,2024-11-17,Consumer,Central
+365,2025-02-20,Corporate,Central
+366,2025-03-31,Corporate,Central
+367,2024-08-29,Consumer,Central
+368,2024-03-18,Small Business,Central
+369,2024-02-06,Consumer,South
+370,2025-06-09,Consumer,South
+371,2024-09-14,Consumer,Central
+372,2025-06-14,Consumer,Central
+373,2025-02-11,Consumer,East
+374,2025-01-18,Corporate,Central
+375,2025-06-16,Corporate,East
+376,2023-12-23,Consumer,Central
+377,2025-03-22,Consumer,South
+378,2025-07-06,Consumer,Central
+379,2024-06-29,Small Business,West
+380,2025-04-18,Consumer,West
+381,2024-04-01,Corporate,East
+382,2024-03-27,Small Business,Central
+383,2024-02-09,Corporate,East
+384,2024-10-01,Small Business,East
+385,2025-08-14,Consumer,West
+386,2024-10-10,Home Office,Central
+387,2024-04-10,Corporate,Central
+388,2024-07-10,Home Office,East
+389,2025-08-22,Consumer,West
+390,2025-01-08,Consumer,West
+391,2024-07-26,Consumer,Central
+392,2024-12-19,Corporate,Central
+393,2025-06-21,Home Office,West
+394,2024-06-02,Home Office,Central
+395,2025-03-17,Consumer,West
+396,2025-02-05,Small Business,South
+397,2024-04-24,Consumer,Central
+398,2024-07-28,Consumer,West
+399,2025-08-06,Consumer,West
+400,2024-08-17,Home Office,Central

@@ -1,0 +1,28 @@
+```mermaid
+erDiagram
+  customers ||--o{ orders : "places"
+  orders ||--o{ order_items : "contains"
+
+  customers {
+    INT customer_id PK
+    DATE signup_date
+    TEXT segment
+    TEXT region
+  }
+
+  orders {
+    INT order_id PK
+    INT customer_id FK
+    DATE order_date
+    TEXT status
+  }
+
+  order_items {
+    INT order_id FK
+    TEXT product_id
+    TEXT category
+    INT qty
+    NUMERIC unit_price
+    NUMERIC discount
+  }
+```
