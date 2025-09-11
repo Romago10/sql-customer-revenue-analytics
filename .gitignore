@@ -1,0 +1,19 @@
+# --- Databases (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# --- Editor / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs / temps / env
+*.log
+*.tmp
+.env
