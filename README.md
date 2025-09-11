@@ -1,4 +1,10 @@
 # Project 2 – Customer & Revenue Analytics (SQL)
+<p>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-SQLite-blue?logo=sqlite&logoColor=white">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-green">
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/Romago10/sql-customer-revenue-analytics">
+  <img alt="Topics" src="https://img.shields.io/badge/Analytics-Cohorts%20%7C%20Window%20Functions-orange">
+</p>
 
 ##  Overview
 This project simulates a **retail transaction database** and demonstrates how SQL can be used to analyze business performance, customer behavior, and product category trends.
