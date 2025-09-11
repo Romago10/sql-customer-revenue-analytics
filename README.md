@@ -53,6 +53,23 @@ sqlite3 project2.db ".read 00_setup_sqlite.sql" ".read 02_analysis_queries_sqlit
 ```sql
 .read 02_analysis_queries_sqlite_optimized.sql
 ```
+## 📥 Downloads (CSV exports)
+
+- **Monthly Revenue**  
+  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/monthly_revenue.csv) ·
+  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/monthly_revenue.csv)
+
+- **Top 5 Categories by Month**  
+  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/top_categories_by_month.csv) ·
+  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/top_categories_by_month.csv)
+
+- **New vs Returning Revenue**  
+  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/new_vs_returning.csv) ·
+  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/new_vs_returning.csv)
+
+- **AOV & Items per Order**  
+  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/aov_items.csv) ·
+  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/aov_items.csv)
 
 ---
 
