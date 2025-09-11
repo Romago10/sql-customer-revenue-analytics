@@ -162,8 +162,14 @@ project2/
 ├─ customers.csv
 ├─ orders.csv
 ├─ order_items.csv
+├─ product_catalog.csv
 ├─ 00_setup_sqlite.sql
 ├─ 02_analysis_queries_sqlite_optimized.sql
+├─ exports/
+│  ├─ monthly_revenue.csv
+│  ├─ top_categories_by_month.csv
+│  ├─ new_vs_returning.csv
+│  └─ aov_items.csv
 ├─ SQL_Monthly_Revenue.png
 ├─ SQL_AOV_ItemsPerOrder_Screenshot.png
 ├─ SQL_New_vs_Returning_revenue_Screenshot.png
