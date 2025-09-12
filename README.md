@@ -1,10 +1,4 @@
-# Project 2 – Customer & Revenue Analytics (SQL)
-<p>
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-SQLite-blue?logo=sqlite&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-green">
-  <img alt="Last commit" src="https://img.shields.io/github/last-commit/Romago10/sql-customer-revenue-analytics">
-  <img alt="Topics" src="https://img.shields.io/badge/Analytics-Cohorts%20%7C%20Window%20Functions-orange">
-</p>
+# 🛒 Project 2 – Customer & Revenue Analytics (SQL)
 
 ##  Overview
 This project simulates a **retail transaction database** and demonstrates how SQL can be used to analyze business performance, customer behavior, and product category trends.
@@ -19,6 +13,44 @@ This project simulates a **retail transaction database** and demonstrates how SQ
 ---
 
 ##  Dataset
+
+```mermaid
+erDiagram
+  customers ||--o{ orders : places
+  orders ||--o{ order_items : contains
+  product_catalog ||..o{ order_items : references
+
+  customers {
+    INT  customer_id PK
+    DATE signup_date
+    TEXT segment
+    TEXT region
+  }
+
+  orders {
+    INT  order_id PK
+    INT  customer_id FK
+    DATE order_date
+    TEXT status
+  }
+
+  order_items {
+    INT  order_id   FK
+    TEXT product_id FK
+    TEXT category
+    INT  qty
+    NUM  unit_price
+    NUM  discount
+  }
+
+  product_catalog {
+    TEXT product_id PK
+    TEXT category
+    NUM  list_price
+  }
+
+*Entity-Relationship Diagram (ERD) of the retail dataset*
+
 - **Customers:** 400  
 - **Orders:** 3,200  
 - **Order Items:** 5,693  
@@ -28,15 +60,13 @@ Data spans **Jun 2024 – Aug 2025** with order statuses (Completed, Returned, C
 
 ---
 
-## Setup (SQLite)
-
-### 1) Quick run (cross-platform)
+##  Setup (SQLite)
+1) Start SQLite in your project folder:
 ```bash
-sqlite3 project2.db ".read 00_setup_sqlite.sql" ".read 02_analysis_queries_sqlite_optimized.sql"
-
+sqlite3 project2.db
 ```
 
-2) Import CSVs (only once):
+2) Import CSVs (if not already done):
 ```sql
 .mode csv
 .import customers.csv customers
@@ -53,23 +83,6 @@ sqlite3 project2.db ".read 00_setup_sqlite.sql" ".read 02_analysis_queries_sqlit
 ```sql
 .read 02_analysis_queries_sqlite_optimized.sql
 ```
-## 📥 Downloads (CSV exports)
-
-- **Monthly Revenue**  
-  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/monthly_revenue.csv) ·
-  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/monthly_revenue.csv)
-
-- **Top 5 Categories by Month**  
-  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/top_categories_by_month.csv) ·
-  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/top_categories_by_month.csv)
-
-- **New vs Returning Revenue**  
-  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/new_vs_returning.csv) ·
-  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/new_vs_returning.csv)
-
-- **AOV & Items per Order**  
-  [View](https://github.com/Romago10/sql-customer-revenue-analytics/blob/main/exports/aov_items.csv) ·
-  [Download raw](https://raw.githubusercontent.com/Romago10/sql-customer-revenue-analytics/main/exports/aov_items.csv)
 
 ---
 
@@ -175,4 +188,4 @@ project2/
 ├─ SQL_New_vs_Returning_revenue_Screenshot.png
 ├─ SQL_Top_Categories_Screenshot.png
 └─ README.md
-```
+
