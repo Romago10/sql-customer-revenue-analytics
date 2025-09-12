@@ -1,0 +1,77 @@
+month       category         revenue    rk
+----------  ---------------  ---------  --
+2024-06-01  Furniture        129203.29  1 
+2024-06-01  Technology       68235.11   2 
+2024-06-01  Appliances       68183.29   3 
+2024-06-01  Office Supplies  15273.77   4 
+2024-06-01  Accessories      11760.54   5 
+2024-07-01  Furniture        144090.42  1 
+2024-07-01  Technology       99624.67   2 
+2024-07-01  Appliances       61991.96   3 
+2024-07-01  Office Supplies  13892.25   4 
+2024-07-01  Accessories      5899.13    5 
+2024-08-01  Furniture        118789.25  1 
+2024-08-01  Appliances       81722.77   2 
+2024-08-01  Technology       74680.79   3 
+2024-08-01  Office Supplies  12753.18   4 
+2024-08-01  Accessories      9501.39    5 
+2024-09-01  Furniture        129609.43  1 
+2024-09-01  Technology       92658.72   2 
+2024-09-01  Appliances       71707.16   3 
+2024-09-01  Office Supplies  13704.67   4 
+2024-09-01  Accessories      10008.49   5 
+2024-10-01  Furniture        110125.82  1 
+2024-10-01  Technology       85477.51   2 
+2024-10-01  Appliances       73751.91   3 
+2024-10-01  Office Supplies  13787.06   4 
+2024-10-01  Accessories      10355.53   5 
+2024-11-01  Furniture        164101.15  1 
+2024-11-01  Technology       82451.83   2 
+2024-11-01  Appliances       73131.94   3 
+2024-11-01  Office Supplies  11123.31   4 
+2024-11-01  Accessories      8969.99    5 
+2024-12-01  Furniture        140977.52  1 
+2024-12-01  Technology       68086.05   2 
+2024-12-01  Appliances       59624.15   3 
+2024-12-01  Office Supplies  10144.92   4 
+2024-12-01  Accessories      9891.64    5 
+2025-01-01  Furniture        124049.71  1 
+2025-01-01  Technology       85750.05   2 
+2025-01-01  Appliances       68756.44   3 
+2025-01-01  Office Supplies  16994.08   4 
+2025-01-01  Accessories      9218.29    5 
+2025-02-01  Furniture        128768.06  1 
+2025-02-01  Appliances       77440.27   2 
+2025-02-01  Technology       75754.08   3 
+2025-02-01  Office Supplies  13625.15   4 
+2025-02-01  Accessories      8567.24    5 
+2025-03-01  Furniture        99330.59   1 
+2025-03-01  Technology       81365.63   2 
+2025-03-01  Appliances       50291.65   3 
+2025-03-01  Office Supplies  13884.86   4 
+2025-03-01  Accessories      11486.04   5 
+2025-04-01  Furniture        125637.34  1 
+2025-04-01  Appliances       80622.61   2 
+2025-04-01  Technology       71595.54   3 
+2025-04-01  Office Supplies  10318.75   4 
+2025-04-01  Accessories      7806.68    5 
+2025-05-01  Furniture        114812.42  1 
+2025-05-01  Technology       106121.58  2 
+2025-05-01  Appliances       96340.88   3 
+2025-05-01  Office Supplies  14234.94   4 
+2025-05-01  Accessories      9554.0     5 
+2025-06-01  Furniture        140354.78  1 
+2025-06-01  Technology       90406.07   2 
+2025-06-01  Appliances       75744.89   3 
+2025-06-01  Office Supplies  13275.71   4 
+2025-06-01  Accessories      10764.19   5 
+2025-07-01  Furniture        120194.91  1 
+2025-07-01  Technology       83160.25   2 
+2025-07-01  Appliances       49121.58   3 
+2025-07-01  Office Supplies  14172.46   4 
+2025-07-01  Accessories      9897.68    5 
+2025-08-01  Furniture        97699.28   1 
+2025-08-01  Appliances       79360.63   2 
+2025-08-01  Technology       73966.91   3 
+2025-08-01  Office Supplies  13350.46   4 
+2025-08-01  Accessories      6795.12    5 
