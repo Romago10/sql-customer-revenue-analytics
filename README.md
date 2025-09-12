@@ -11,13 +11,12 @@ This project simulates a **retail transaction database** and demonstrates how SQ
 - Business storytelling from raw data
 
 ---
-
 **Entity-Relationship Diagram (ERD)**
 
 ```mermaid
 erDiagram
   CUSTOMERS ||--o{ ORDERS : places
-  ORDERS   ||--o{ ORDER_ITEMS : contains
+  ORDERS ||--o{ ORDER_ITEMS : contains
   PRODUCT_CATALOG ||--o{ ORDER_ITEMS : references
 
   CUSTOMERS {
@@ -48,7 +47,7 @@ erDiagram
     string category
     float list_price
   }
-
+```
 
 *Entity-Relationship Diagram (ERD) of the retail dataset*
 
