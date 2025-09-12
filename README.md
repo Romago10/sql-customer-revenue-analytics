@@ -12,42 +12,43 @@ This project simulates a **retail transaction database** and demonstrates how SQ
 
 ---
 
-##  Dataset
+**Entity-Relationship Diagram (ERD)**
 
 ```mermaid
 erDiagram
-  customers ||--o{ orders : places
-  orders ||--o{ order_items : contains
-  product_catalog ||..o{ order_items : references
+  CUSTOMERS ||--o{ ORDERS : places
+  ORDERS   ||--o{ ORDER_ITEMS : contains
+  PRODUCT_CATALOG ||--o{ ORDER_ITEMS : references
 
-  customers {
-    INT  customer_id PK
-    DATE signup_date
-    TEXT segment
-    TEXT region
+  CUSTOMERS {
+    int customer_id
+    date signup_date
+    string segment
+    string region
   }
 
-  orders {
-    INT  order_id PK
-    INT  customer_id FK
-    DATE order_date
-    TEXT status
+  ORDERS {
+    int order_id
+    int customer_id
+    date order_date
+    string status
   }
 
-  order_items {
-    INT  order_id   FK
-    TEXT product_id FK
-    TEXT category
-    INT  qty
-    NUM  unit_price
-    NUM  discount
+  ORDER_ITEMS {
+    int order_id
+    string product_id
+    string category
+    int qty
+    float unit_price
+    float discount
   }
 
-  product_catalog {
-    TEXT product_id PK
-    TEXT category
-    NUM  list_price
+  PRODUCT_CATALOG {
+    string product_id
+    string category
+    float list_price
   }
+
 
 *Entity-Relationship Diagram (ERD) of the retail dataset*
 
