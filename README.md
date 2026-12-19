@@ -1,7 +1,7 @@
-# 🛒 Project 2 – Customer & Revenue Analytics (SQL)
+# Customer & Revenue Analytics (SQL)
 
-##  Overview
-This project simulates a **retail transaction database** and demonstrates how SQL can be used to analyze business performance, customer behavior, and product category trends.
+## Overview
+I built a simulated retail transaction database to practice answering questions about customer activity, revenue, and product performance. The focus is on building reusable SQL queries and interpreting the results, rather than modeling a real retailer.
 
 **Key Skills Demonstrated:**
 - SQL schema design & data loading  
@@ -60,38 +60,41 @@ Data spans **Jun 2024 – Aug 2025** with order statuses (Completed, Returned, C
 
 ---
 
-##  Setup (SQLite)
-1) Start SQLite in your project folder:
+## Reproduce the analysis (SQLite)
+Use a fresh local database and the SQLite command-line shell (the project originally used SQLite 3.50.4). From the repository root:
 ```bash
 sqlite3 project2.db
 ```
 
-2) Import CSVs (if not already done):
+Import the included CSV files into the new database. The SQLite shell will use the header row when creating new tables:
 ```sql
 .mode csv
 .import customers.csv customers
 .import orders.csv orders
 .import order_items.csv order_items
+.import product_catalog.csv product_catalog
 ```
 
-3) Create the reusable view + indexes and pretty output:
+Create the reusable view and indexes:
 ```sql
 .read 00_setup_sqlite.sql
 ```
 
-4) Run all analyses:
+Run the analysis queries:
 ```sql
 .read 02_analysis_queries_sqlite_optimized.sql
 ```
 
+To regenerate the committed CSV rollups, run `.read 03_exports.sql` from the repository root inside the same SQLite shell. This overwrites the four tracked export files. The `01_build_schema.sql` file is the separate PostgreSQL-oriented schema example and isn't needed for the SQLite workflow.
+
 ---
 
-##  Results
+## Results from the simulated data
 
 ### Revenue by Month
 ![Monthly Revenue](SQL_Monthly_Revenue.png)
 - Revenue ranged from **$256K (Mar 2025)** to **$341K (May 2025)**.  
-- Seasonal peaks in **Nov 2024** and **May 2025**.
+- The two highest observed months were **Nov 2024** and **May 2025**; this short sample cannot establish seasonality.
 
 ### Average Order Value (AOV) & Items per Order
 ![AOV and Items per Order](SQL_AOV_ItemsPerOrder_Screenshot.png)
@@ -101,22 +104,20 @@ sqlite3 project2.db
 ### New vs Returning Customers
 ![New vs Returning Revenue](SQL_New_vs_Returning_revenue_Screenshot.png)
 - **Jun 2024:** New customers drove ~76% of revenue.  
-- From **Jul 2024 onward**, returning customers dominate (~90–99% of monthly revenue).  
-- Strong retention → customers make repeat purchases quickly.
+- Returning revenue was about **51% in Jul 2024**, **67% in Aug 2024**, and **80% in Sep 2024**, then about 90% or higher in most later months. The implied pattern depends on the simulated data and the observation window.
 
 ### Top 5 Categories by Monthly Revenue
 ![Top Categories](SQL_Top_Categories_Screenshot.png)
-- **Furniture** dominates every month ($100K–$164K).  
+- **Furniture** leads every month (about $98K–$164K).  
 - **Technology** and **Appliances** alternate between #2 and #3 spots.  
-- **Office Supplies & Accessories** are stable but minor (~$10–15K).
+- Office Supplies and Accessories rank below the three leading categories in the simulated data.
 
 ### Repeat Customer Rate
-- Repeat customer share grows quickly, stabilizing at **60–70% of active customers per month**.  
-- Demonstrates strong **customer loyalty and retention**.
+- This query counts customers whose first observed completed order month was earlier than the current month, divided by that month's active customers. The share is 42.9% in July 2024 and reaches 100% in July and August 2025. It is not a retention rate for an actual business.
 
 ### Days Between Orders
 - Using `LAG()` + `julianday()`, we calculated order frequency at the customer level.  
-- **Average gap between purchases:** ~30–45 days.
+- **Mean gap between completed orders:** 52.8 days (median: 38 days).
 
 ---
 
@@ -155,10 +156,13 @@ ORDER BY month, rk;
 
 ---
 
-##  Business Takeaways
-- Furniture is the primary driver; diversifying into Technology/Appliances could reduce dependency.  
-- Returning customers generate the majority of revenue → loyalty programs and cross-sell campaigns could lift lifetime value.  
-- Seasonal peaks (Nov & May) present opportunities for **inventory planning and marketing pushes**.
+## What I would investigate next
+- Furniture leads monthly revenue in the simulated data. In a real business, I would compare profit margins and demand across categories before recommending diversification.
+- Returning customers account for much of the later observed revenue. I would validate customer identifiers and historical coverage before evaluating loyalty or cross-sell opportunities.
+- November 2024 and May 2025 are high-revenue months. More years of data would be needed to assess recurring seasonality.
+- These outputs use completed orders only; revenue is quantity × unit price × (1 − discount), not net realized revenue after returns.
+
+The CSVs are simulated project inputs. No real retailer or customer behavior is represented. See the repository license for the code.
 
 ---
 
@@ -177,7 +181,9 @@ project2/
 ├─ order_items.csv
 ├─ product_catalog.csv
 ├─ 00_setup_sqlite.sql
+├─ 01_build_schema.sql
 ├─ 02_analysis_queries_sqlite_optimized.sql
+├─ 03_exports.sql
 ├─ exports/
 │  ├─ monthly_revenue.csv
 │  ├─ top_categories_by_month.csv
@@ -188,4 +194,4 @@ project2/
 ├─ SQL_New_vs_Returning_revenue_Screenshot.png
 ├─ SQL_Top_Categories_Screenshot.png
 └─ README.md
-
+```

@@ -1,8 +1,9 @@
-.headers on
-.mode csv
-
 -- ensure view/indexes exist
 .read 00_setup_sqlite.sql
+
+-- Setup uses column mode for interactive queries; switch back for CSV exports.
+.headers on
+.mode csv
 
 -- 1) monthly revenue
 .once exports/monthly_revenue.csv
