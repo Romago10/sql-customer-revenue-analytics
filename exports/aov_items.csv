@@ -1,3 +1,2 @@
-avg_order_value  avg_items_per_order
----------------  -------------------
-1556.58          5.27               
+avg_order_value,avg_items_per_order
+1556.58,5.27
